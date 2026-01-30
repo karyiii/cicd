@@ -1,4 +1,4 @@
-name: hello sandeep
+name: hello karan
 
 on: 
 
@@ -14,5 +14,5 @@ jobs:
 
     - name: Print hello message
 
-      run: echo "hello sandep"
+      run: echo "hello karan"
  
